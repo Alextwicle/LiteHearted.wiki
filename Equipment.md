@@ -5,7 +5,7 @@ WIP
 - Shulker sickle
 
 # Uniques (exclusive)
-- Pure Nail
+- Pure Nail: https://github.com/Alextwicle/LiteHearted/wiki/Pure-Nail
 - Freezing Foil
 - Haemorrhaxe
 
