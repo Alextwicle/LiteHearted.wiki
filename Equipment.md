@@ -1,8 +1,8 @@
 WIP
 # Consistancy items
-Shulker scythe
-Shulker greatsword
-Shulker sickle
+- Shulker scythe
+- Shulker greatsword
+- Shulker sickle
 
 # Uniques (exclusive)
 - Pure Nail
