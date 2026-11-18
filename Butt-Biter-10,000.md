@@ -1,6 +1,6 @@
 -Dedicated item: this item is dedicated to 'javaacount' for being a playtester-
 
-The Butt Biter 10,000 is a special double axe, its unique effect is that it has every axe enchantment at level 1, its base stats are 20 attack damage and 1 attack speed
+The Butt Biter 10,000 is a special double axe, its unique effect is that it has every axe enchantment at level 1, its base stats are 12 attack damage and 1 attack speed
 
 ## Obtaining
 To obtain the Butt Biter 10,000 the user must combine 4 nether stars, 1 netherite axe, and 1 enderite smithing template at an altar of the accursed or using the satchel of voids
