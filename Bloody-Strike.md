@@ -4,4 +4,4 @@ Bloody strike is a 'Aspect' enchantment, this means that it applies a effect on-
 Bloody strike applies the bleed effect on hit, bleed does DOT (damage over time) it is literally just the wither effect but it has red particles instead of black ones and is internally called bleed, there are literally zero functional differences between the two
 
 ## History
-Bloody strike only exists because there where two identical 'Withering' enchantments and one of the playtesters (Phoenix) wanted a way to apply the bleed effect from spell engine
+Bloody strike only exists because there were two identical 'Withering' enchantments and one of the playtesters (Phoenix) wanted a way to apply the bleed effect from spell engine
