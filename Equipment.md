@@ -15,4 +15,4 @@ These are items considered as 'Uniques' (rare version of a item with a special t
 ## Dedicated Items
 These are items dedicated to someone for some reason
 ### [Butt Biter 10,000]()
-### Heavy Heart
+### [Heavy Heart](https://github.com/Alextwicle/LiteHearted/wiki/Heavy-Heart)
