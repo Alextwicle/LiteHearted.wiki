@@ -21,7 +21,7 @@ These are items dedicated to someone for some reason
 These are custom enchantments added by LiteHearted
 ### [(Technical) Heavy Hearted](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Heavy-Hearted)
 ### [(Technical) Heavy Souled](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Heavy-Souled)
-### (Techncal) Pogo
+### [(Techncal) Pogo](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Pogo)
 ### (Technical) Hematic
 ### (Technical) Frost-Over
 ### Bloody Strike
