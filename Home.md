@@ -6,7 +6,6 @@ If you want to know something about a mechanic within a mod inside LiteHearted, 
 
 # Sections
 
-## Equipment
-https://github.com/Alextwicle/LiteHearted/wiki/Equipment
+## [Equipment](url)
 
-## Class Guides
+## [Class Guides]()
