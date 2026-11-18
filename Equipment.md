@@ -1,18 +1,18 @@
-WIP
-# Consistancy items
-- Shulker scythe
-- Shulker greatsword
-- Shulker sickle
+# Custom Items
 
-# Uniques (exclusive)
-- Pure Nail: https://github.com/Alextwicle/LiteHearted/wiki/Pure-Nail
-- Freezing Foil
-- Haemorrhaxe
+## Consistency items
+These are items added for consistency... aka missing items
+### Shulker scythe
+### Shulker greatsword
+### Shulker sickle
 
-# Uniques (From other mods)
+## Uniques 
+These are items considered as 'Uniques' (rare version of a item with a special trait or ability)
+### [Pure Nail](https://github.com/Alextwicle/LiteHearted/wiki/Pure-Nail)
+### Freezing Foil
+### Haemorrhaxe
 
-# Demi-Uniques (From other mods)
-
-# Dedicated Items
-- Butt Biter 10,000
-- Heavy Heart
+## Dedicated Items
+These are items dedicated to someone for some reason
+### [Butt Biter 10,000]()
+### Heavy Heart
