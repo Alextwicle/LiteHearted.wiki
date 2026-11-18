@@ -1,4 +1,3 @@
-# Shulker Scythe
 The shulker scythe is the final material tier of scythe, it simply gains 0.5 attack damage some durrability and a little boost to its attack and mining speed
 
 ## Obtaining
