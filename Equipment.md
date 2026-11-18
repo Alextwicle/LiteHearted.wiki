@@ -23,7 +23,7 @@ These are custom enchantments added by LiteHearted
 ### [(Technical) Heavy Souled](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Heavy-Souled)
 ### [(Techncal) Pogo](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Pogo)
 ### [(Technical) Hematic](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Hematic)
-### (Technical) Frost-Over
+### [(Technical) Frost-Over](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Frost%E2%80%90Over)
 ### [Bloody Strike](https://github.com/Alextwicle/LiteHearted/wiki/Bloody-Strike)
 ### [Backup Magic Protection](https://github.com/Alextwicle/LiteHearted/wiki/Backup-Magic-Protection)
 ### (Curse) Dull
