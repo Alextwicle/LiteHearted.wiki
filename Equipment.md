@@ -24,7 +24,7 @@ These are custom enchantments added by LiteHearted
 ### [(Techncal) Pogo](https://github.com/Alextwicle/LiteHearted/wiki/(Technical-Enchantment)-Pogo)
 ### (Technical) Hematic
 ### (Technical) Frost-Over
-### Bloody Strike
+### [Bloody Strike](https://github.com/Alextwicle/LiteHearted/wiki/Bloody-Strike)
 ### [Backup Magic Protection](https://github.com/Alextwicle/LiteHearted/wiki/Backup-Magic-Protection)
 ### (Curse) Dull
 ### (Curse) Double Edged
