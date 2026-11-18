@@ -1,6 +1,5 @@
 -Dedicated item: This item is dedicated to 'LucasPoggy' for contributing a ton of item sprites and even making the logo-
 
-# Overview
 The Heavy Heart is a mace with 8 attack damage and 1 attack speed, it also possess three tiers which drastically change its behavior, all of these tiers grant absorption and one point of double jump on hit
 
 ## Tier 1
