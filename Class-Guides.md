@@ -7,6 +7,7 @@ Guides for each class in the modpack
 ## Fire Mage
 ### First Equipment
 Armor: Fire mage armor, mage armor, or bone armor are all viable options
+
 Runes: Charcoal is the best earlygame source of runes
 ## Frost Mage
 ### First Equipment
