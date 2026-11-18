@@ -10,7 +10,7 @@ These are items added for consistency... aka missing items
 These are items considered as 'Uniques' (rare version of a item with a special trait or ability)
 ### [Pure Nail](https://github.com/Alextwicle/LiteHearted/wiki/Pure-Nail)
 ### [Freezing Foil](https://github.com/Alextwicle/LiteHearted/wiki/Freezing-Foil)
-### [Haemorrhaxe]()
+### [Haemorrhaxe](https://github.com/Alextwicle/LiteHearted/wiki/Haemorrhaxe)
 
 ## Dedicated Items
 These are items dedicated to someone for some reason
