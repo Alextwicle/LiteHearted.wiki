@@ -1,6 +1,5 @@
 -Dedicated item: this item is dedicated to 'javaacount' for being a playtester-
 
-# Overview
 The Butt Biter 10,000 is a special double axe, its unique effect is that it has every axe enchantment at level 1, its base stats are 20 attack damage and 1 attack speed
 
 ## Obtaining
