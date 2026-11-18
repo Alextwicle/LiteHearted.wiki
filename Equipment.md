@@ -25,7 +25,7 @@ These are custom enchantments added by LiteHearted
 ### (Technical) Hematic
 ### (Technical) Frost-Over
 ### Bloody Strike
-### Backup Magic Protection
+### [Backup Magic Protection](https://github.com/Alextwicle/LiteHearted/wiki/Backup-Magic-Protection)
 ### (Curse) Dull
 ### (Curse) Double Edged
 ### (Curse) Lazyness
