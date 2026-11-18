@@ -8,4 +8,4 @@ If you want to know something about a mechanic within a mod inside LiteHearted, 
 
 ## [Equipment](url)
 
-## [Class Guides]()
+## [Class Guides](https://github.com/Alextwicle/LiteHearted/wiki/Class-Guides)
