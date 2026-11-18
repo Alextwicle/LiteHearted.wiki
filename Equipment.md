@@ -16,3 +16,17 @@ These are items considered as 'Uniques' (rare version of a item with a special t
 These are items dedicated to someone for some reason
 ### [Butt Biter 10,000](https://github.com/Alextwicle/LiteHearted/wiki/Butt-Biter-10,000)
 ### [Heavy Heart](https://github.com/Alextwicle/LiteHearted/wiki/Heavy-Heart)
+
+## Enchantments
+These are custom enchantments added by LiteHearted
+### (Technical) Heavy Hearted
+### (Technical) Heavy Souled
+### (Techncal) Pogo
+### (Technical) Hematic
+### (Technical) Frost-Over
+### Bloody Strike
+### Backup Magic Protection
+### (Curse) Dull
+### (Curse) Double Edged
+### (Curse) Lazyness
+WIP
