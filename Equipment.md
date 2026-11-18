@@ -2,7 +2,7 @@
 
 ## Consistency items
 These are items added for consistency... aka missing items
-### Shulker scythe
+### [Shulker scythe](https://github.com/Alextwicle/LiteHearted/wiki/Shulker-scythe)
 ### Shulker greatsword
 ### Shulker sickle
 
