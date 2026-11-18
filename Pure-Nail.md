@@ -1,4 +1,4 @@
-# Overview
+# Pure Nail
 The Pure Nail is the unique for the short-swords sub-class, its a very fast short-sword with a devastating (for its speed) 8 attack damage, it also allows the player to pogo starting in version 1.2.0 'Bloodlust'
 
 ## Obtaining
