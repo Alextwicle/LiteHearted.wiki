@@ -1,0 +1,5 @@
+Skyspawn protection is a custom mechanic unique to LiteHearted
+
+Every 5 seconds, if the player has both died before the last check and is in their air when the check happens, the player will be given total damage immunity lasting until they come in contact with the ground
+
+Skyspawn protection exists because of a insanely rare bug on servers, where the sever gets confused as to where a player should respawn if the die the second they travel between two dimensions, this bug causes the player to respawn at a very high Y value and become softlocked, skyspawn protection fixes that as if it detects a softlocked player they will be given damage immunity until they are safe once more
