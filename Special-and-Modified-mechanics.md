@@ -3,4 +3,4 @@ All mechanics that are either unique to LiteHearted or have been modified from t
 ## Special Mechanics
 
 ## Modified Mechanics
-### Cobblestone Errosion
+### [Cobblestone Erosion](https://github.com/Alextwicle/LiteHearted/wiki/Cobblestone-Errosion-(Modified-mechanic))
