@@ -1,7 +1,7 @@
 All mechanics that are either unique to LiteHearted or have been modified from their original behaviors
 
 ## Special Mechanics
-### [Skyspawn protection]()
+### [Skyspawn protection](https://github.com/Alextwicle/LiteHearted/wiki/Skyspawn-Protection)
 
 ## Modified Mechanics
 ### [Cobblestone Erosion](https://github.com/Alextwicle/LiteHearted/wiki/Cobblestone-Erosion-(Modified-mechanic))
