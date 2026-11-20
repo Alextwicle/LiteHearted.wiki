@@ -9,3 +9,5 @@ If you want to know something about a mechanic within a mod inside LiteHearted, 
 ## [Equipment](https://github.com/Alextwicle/LiteHearted/wiki/Equipment)
 
 ## [Class Guides](https://github.com/Alextwicle/LiteHearted/wiki/Class-Guides)
+
+## [Special and Modified Mechanics]
