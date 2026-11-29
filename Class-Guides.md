@@ -11,7 +11,7 @@ Weapons: Any of the copper weapons are a good start (EX: copper sword, copper sc
 ### Boss one: Raid
 -Tho this boss does not get a 'intro' for technical reasons... it is still officially boss in LiteHearted, its a horde boss-
 
-Armor: Berserk-er armor or warrior armor
+Armor: Viking armor or warrior armor
 
 Weapons: Iron/diamond tier weapon (Sword scythe etc...)
 
@@ -21,7 +21,7 @@ Trinkets: Ruby ring/necklace/trinket, warrior skill book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of a raid... killing it is essential to enchanting-
 
-Armor: Berserk-er armor or warrior armor
+Armor: Viking armor or warrior armor
 
 Weapons: Iron/diamond tier weapon (Sword scythe etc...)
 
