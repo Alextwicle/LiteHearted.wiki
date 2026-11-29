@@ -44,6 +44,7 @@ Off hand(If applicable with your weapon choice): Netherite kite shield or gilded
 Trinkets: Netherite ruby ring/necklace/trinket, totem of undying, warrior skill book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 Armor: Netherite berserker armor
 
 Weapons: Netherite tier melee weapon (Sword scythe etc...)
@@ -68,6 +69,7 @@ Weapons: Fire staff or ruby fire staff
 Trinkets: Topaz ring/necklace/trinket, fire mage skill book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of the raid, killing it is essential to enchanting-
+
 Armor: Fire mage armor (DPS) or Tin armor (Defense)
 
 Weapons: Fire staff or ruby fire staff
@@ -75,6 +77,7 @@ Weapons: Fire staff or ruby fire staff
 Trinkets: Topaz ring/necklace/trinket, fire mage skill book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Netherite fire mage robes
 
 Weapons: Netherite fire staff or netherite fire wand
@@ -82,6 +85,7 @@ Weapons: Netherite fire staff or netherite fire wand
 Trinkets: Netherite topaz ring/necklace/trinket, totem of undying, fire mage skill book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 Armor: Netherite fire mage robes
 
 Weapons: Netherite fire staff or netherite fire wand
@@ -104,6 +108,7 @@ Weapons: Frost staff or smaragdant frost staff
 Trinkets: Tanzanite ring/necklace/trinket, frost mage skill book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of the raid, killing it is essential to enchanting-
+
 Armor: Frost mage armor (DPS) or Tin armor (Defense)
 
 Weapons: Frost staff or smaragdant frost staff
@@ -111,6 +116,7 @@ Weapons: Frost staff or smaragdant frost staff
 Trinkets: Tanzanite ring/necklace/trinket, frost mage skill book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Netherite frost mage robes
 
 Weapons: Netherite frost staff or netherite frost wand
@@ -118,6 +124,7 @@ Weapons: Netherite frost staff or netherite frost wand
 Trinkets: Netherite tanzanite ring/necklace/trinket, totem of undying, frost mage skill book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 Armor: Netherite frost mage robes
 
 Weapons: Netherite frost staff or netherite frost wand
@@ -140,6 +147,7 @@ Weapons: Arcane staff or crystal arcane staff
 Trinkets: Topaz ring/necklace/trinket, arcane mage skill book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of the raid, killing it is essential to enchanting-
+
 Armor: Arcane mage armor (DPS) or Tin armor (Defense)
 
 Weapons: Arcane staff or crystal arcane staff
@@ -147,6 +155,7 @@ Weapons: Arcane staff or crystal arcane staff
 Trinkets: Topaz ring/necklace/trinket, arcane mage skill book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Netherite arcane mage armor
 
 Weapons: Netherite arcane mage staff or netherite arcane mage wand
@@ -154,6 +163,7 @@ Weapons: Netherite arcane mage staff or netherite arcane mage wand
 Trinkets: Netherite topaz ring/necklace/trinket, Totem of undying, arcane mage skill book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 ### Armor: Netherite arcane mage robes
 
 Weapons: Netherite arcane mage staff or netherite arcane mage wand
@@ -174,6 +184,7 @@ Weapons: Diamond knife or iron sickle
 Trinkets: Diamond ring/necklace, Tier one CD trinket fang or tier one CR trinket dice, rogue skill book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of the raid, killing it is essential to enchanting-
+
 Armor: Assassin armor (DPS) or iron armor (Defense)
 
 Weapons: Diamond knife or iron sickle
@@ -181,6 +192,7 @@ Weapons: Diamond knife or iron sickle
 Trinkets: Diamond ring/necklace, Tier one CD trinket fang or tier one CR trinket dice, rogue skill book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Netherite assasin armor
 
 Weapons: Netherite knife, netherite dagger (Alt form: knife), netherite sickle, or netherite sickle (Alt form: sickle)
@@ -188,6 +200,7 @@ Weapons: Netherite knife, netherite dagger (Alt form: knife), netherite sickle, 
 Trinkets: Diamond ring/necklace, Tier one CD trinket fang or tier one CR trinket dice, totem of undying, rogue skill book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 Armor: Netherite assasin armor
 
 Weapons: Netherite knife, netherite dagger (Alt form: knife), netherite sickle, or netherite sickle (Alt form: sickle)
@@ -210,6 +223,7 @@ Off-hand: Iron kite shield
 Trinkets: Citrine ring/necklace/trinket, paladin skill book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of the raid, killing it is essential to enchanting-
+
 Armor: Paladin armor
 
 Weapons: Skillet
@@ -219,6 +233,7 @@ Off-hand: Iron kite shield
 Trinkets: Citrine ring/necklace/trinket, paladin skill book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Netherite paladin armor
 
 Weapons: Netherite morningstar
@@ -228,6 +243,7 @@ Off-hand: Netherite kite shield
 Trinkets: Netherite citrine ring/necklace/trinket, totem of undying, paladin skill book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 Armor: Netherite paladin armor
 
 Weapons: Netherite morningstar
@@ -252,6 +268,7 @@ Off-hand: Kite shield
 Trinkets: Sapphire ring/necklace sapphire trinket or ever-flowing vial holy spell book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of the raid, killing it is essential to enchanting-
+
 Armor: Paladin armor (Defensive) or prior armor (healing based)
 
 Weapons: Diamond holy wand/staff
@@ -261,6 +278,7 @@ Off-hand: Kite shield
 Trinkets: Sapphire ring/necklace sapphire trinket or ever-flowing vial holy spell book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Netherite prior robes
 
 Weapons: Netheire holy wand/staff
@@ -270,6 +288,7 @@ Off-hand: Netherite kite shield
 Trinkets: Netherite sapphire ring/necklace netherite sapphire trinket or ever-flowing vial, totem of undying, holy spell book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 Armor: Netherite prior robes
 
 Weapons: Netherite holy wand/staff
@@ -286,6 +305,7 @@ Weapon: If you are lucky and find a mage hut... take the amethyst to make a amet
 Arrows: You should instantly start either a chicken farm or find a fletcher
 ### Boss one: Raid
 -Tho this boss does not get a 'intro' for technical reasons... it is still officially boss in LiteHearted, its a horde boss-
+
 Armor: Ranger armor (DPS) or bone armor (Movement)
 
 Weapons: Amethyst long/short bow (If lucky) or bow/longbow/crossbow (If unlucky)
@@ -293,6 +313,7 @@ Weapons: Amethyst long/short bow (If lucky) or bow/longbow/crossbow (If unlucky)
 Trinkets: Jade ring/necklace/trinket, Archer skill book, fox backpack
 ### Boss two: invoker
 -The invoker is in the final wave of the raid, killing it is essential to enchanting-
+
 Armor: Ranger armor (DPS) or bone armor (Movement)
 
 Weapons: Amethyst long/short bow (If lucky) or bow/longbow/crossbow (If unlucky)
@@ -300,6 +321,7 @@ Weapons: Amethyst long/short bow (If lucky) or bow/longbow/crossbow (If unlucky)
 Trinkets: Jade ring/necklace/trinket, Archer skill book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Netherite ranger armor
 
 Weapons: Netherite longbow/short bow/rapid crossbow/heavy crossbow
@@ -307,6 +329,7 @@ Weapons: Netherite longbow/short bow/rapid crossbow/heavy crossbow
 Trinkets: Netherite jade ring/necklace/trinket, totem of undying, Archer skill book, wither backpack (Most important item)
 ### Boss four: Ender dragon
 -This is a Lite Modpack... its not even combat focused, did you expect to fight 20 million bosses?-
+
 Armor: Netherite ranger armor
 
 Weapons: Netherite short/rapid-cross/long/heavy-cross bow
