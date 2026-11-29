@@ -34,6 +34,7 @@ Off-hand(If applicable with your weapon choice): Either a torch or a shield, use
 Trinkets: Ruby ring/necklace/trinket, warrior skill book, fox backpack
 ### Boss three: Wither
 -Do not I repeat do not spawn it near your base... wait everyone already knows that duh-
+
 Armor: Berserker armor
 
 Weapons: Netherite tier melee weapon (Sword, scythe etc...)
