@@ -5,7 +5,7 @@ Modrinths first full release... for real this time
 
 -why version 'B' section-
 
-The version is 'B' because the OG 1.0.0 version had to be redone entirely, due to a few mild differences in modrinths EULA and curseforges, a really weird compatibility problem between map stitch and image2map, one of the mods not properly disclosing they swapped to vibecoded content at the time and thus getting removed and finally the seperate issue with the (now non-existent) stellarity 6.0.0/6.0.1 versions (see their discord for more info, long story short someone contributed AI code while claiming it was man-made code)
+The version is 'B' because the OG 1.0.0 version had to be redone entirely, due to a few mild differences in modrinths EULA and curseforges, a really weird compatibility problem between map stitch and image2map, one of the mods not properly disclosing they swapped to vibecoded content and thus getting removed and finally the seperate issue with the (now non-existent) stellarity 6.0.0/6.0.1 versions (see their discord for more info, long story short someone contributed AI code while claiming it was man-made code)
 
 -Actual patch notes-
 
