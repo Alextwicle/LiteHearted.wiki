@@ -3,16 +3,19 @@
 ## 1.0.0(B) 'Rebirth Of The World'
 Modrinths first full release... for real this time
 
-The version is 'B' because the OG 1.0.0 version had to be redone entirely, due to a few mild differences in modrinths EULA and curseforges, a really weird compatibility problem between map stitch and image2map, and finally the issue with the (now non-existent) stellarity 6.0.0/6.0.1 versions (see their discord for more info, long story short someone contributed AI code while claiming it was man-made code)
+-why version 'B' section-
 
-This version is *mostly* compatible with worlds from the abandoned curseforge version, and you can migrate them with minimal issues, however a few mild things will be lost (items from Illager invasion, enchantment tables placed down in the world, bedrockify cauldrons and enchanting infusers)
+The version is 'B' because the OG 1.0.0 version had to be redone entirely, due to a few mild differences in modrinths EULA and curseforges, a really weird compatibility problem between map stitch and image2map, one of the mods not properly disclosing they swapped to vibecoded content at the time and thus getting removed and finally the seperate issue with the (now non-existent) stellarity 6.0.0/6.0.1 versions (see their discord for more info, long story short someone contributed AI code while claiming it was man-made code)
+
+-Actual patch notes-
+
+This version is mostly compatible with worlds from the abandoned curseforge version, and you can migrate them with minimal issues, however a few mild things will be lost (items from Illager invasion, enchantment tables placed down in the world, bedrockify cauldrons and enchanting infusers)
 
 The modrinth version of LiteHearted has a lot of the stuff we originally planned to include, but couldn't on curseforge, it is basically the most complete the pack has ever been
 
 New easter egg: LiteHearted now has an easter egg that makes the world the size of a large legacy console edition world (/trigger lh_legacy_size) if your a server owner and do not want your players to be able to activate it, use /function litehearted:legacy_size_lock and they wont be able to
 
--devnote-
-Sorry for the absurd delay on the migration... tho on a positive note 26.3 support is coming next update so there is that to look forward to
+-devnote- Sorry for the absurd delay on the migration... tho on a positive note 26.3 support is coming next update so there is that to look forward to
 
 Final note: our curseforge version will be delisted once this is approved, there is no way to reasonably remove stellarity 6.0.0/6.0.1 from it and it is the stellarity develpment team wishes for those versions to not be on modrinth or on curseforge any longer (due to containing vibe'code' from a 'contributor') once delisted you will no longer be able to install the curseforge version but if you have it it will remain installed, thank you for your understanding on this
 
